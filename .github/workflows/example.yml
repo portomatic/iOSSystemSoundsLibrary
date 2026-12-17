@@ -2,7 +2,7 @@ name: Example app
 
 on:
   push:
-    branches: [master]
+    branches: [master, gate-m5d]
   pull_request:
 
 permissions:
@@ -11,7 +11,7 @@ permissions:
 jobs:
   build:
     name: Build SoundBrowser (iOS Simulator)
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-m5d
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
